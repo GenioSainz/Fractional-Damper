@@ -53,10 +53,10 @@ def plot_subplots(data_0_1,data_3_2,title):
     figh         = figw*ar**-1 
     fig, ax_arr  = plt.subplots(6,2,constrained_layout=True,figsize=(figw,figh),sharex=True)
     ar           = ar**-1
-    xla          = r'Time (s)'
-    yla          = r'Strain (%)'
+    xla          = 'Time (s)'
+    yla          = 'Strain (%)'
 
-    leg    = [r'B50/70',r'10\%CR',r'3\%SBS',r'2\%SASOBIT',r'8\%CR+3\%SBS',r'8\%CR+3\%SBS+2\%SASOBIT']
+    leg    = ['B50/70','10 CR','3 SBS','2 SASOBIT','8 CR + 3 SBS','8 CR + 3 SBS + 2 SASOBIT']
     color  = ['tab:blue','tab:orange']
 
     for col in range(2):
