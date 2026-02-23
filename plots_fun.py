@@ -19,8 +19,6 @@ plt.rc('legend',fontsize =FS-1)
 plt.rc('legend',facecolor='w')
 plt.rc('lines' ,linewidth=0.5)    
 
-plt.rcParams.update({"font.family": "serif","font.serif":  "Times New Roman"})
-
 
 def get_RSS(data_y, data_fit):
     
